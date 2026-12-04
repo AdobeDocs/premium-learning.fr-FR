@@ -18,5 +18,5 @@ ht-degree: 1%
 
 ## Existe-t-il un canal ou un forum de support dédié pour les membres d’une cohorte ?
 
-Chaque cohorte Adobe Premium Learning propose un **forum de discussion** où les membres de la cohorte, ainsi que l’instructeur et l’animateur, peuvent avoir des conversations sur ce que vous apprenez, poser des questions, etc. Le forum de discussion de la cohorte est un excellent moyen d’interagir avec vos pairs en dehors des sessions. Le forum de discussion devient disponible **le premier jour de votre cohorte**, dans [Mon hub](https://experienceleague.adobe.com/en/premium/home).
+Chaque cohorte Adobe Premium Learning propose un **forum de discussion** où les membres de la cohorte, ainsi que l’instructeur et l’animateur, peuvent avoir des conversations sur ce que vous apprenez, poser des questions, etc. Le forum de discussion de la cohorte est un excellent moyen d’interagir avec vos pairs en dehors des sessions. Le forum de discussion devient disponible **le premier jour de votre cohorte**, dans [Mon hub](https://experienceleague.adobe.com/fr/premium/home).
 

@@ -47,4 +47,4 @@ Référence rapide permettant de lire l’onglet « Détails de l’inscription 
 - Chaque ligne = une inscription au cours, pas un élève. Un élève avec 3 cours apparaît 3 fois.
 - Les lignes à rythme automatique afficheront toujours des vides pour le statut de diffusion de la classe, la présence, le début/la fin de la classe et le fuseau horaire. Ces colonnes s’appliquent uniquement aux sessions en direct.
 
-**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case).
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr).
