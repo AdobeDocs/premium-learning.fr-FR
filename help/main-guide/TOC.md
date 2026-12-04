@@ -1,11 +1,12 @@
 ---
 user-guide-title: Centre d’aide Premium Learning
 user-guide-description: Obtenez des réponses sur Premium Learning, notamment sur les avantages et le renouvellement des abonnements, la préparation des cours de cohorte et d’instructeur en direct, la configuration requise, la replanification et les annulations, ainsi que le support technique.
+hold: true
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 autotag-review: '2026-10-28T16:28:39.221Z'
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
 source-wordcount: '146'
 ht-degree: 3%
@@ -40,5 +41,5 @@ ht-degree: 3%
     - [Préparer un cours en direct pour l’instructeur](/help/main-guide/live-instructor-course-readiness/course-preparation/prepare-for-live-instructor-course.md)
     - [Rejoindre une session de cours en direct pour un instructeur](/help/main-guide/live-instructor-course-readiness/course-preparation/join-live-instructor-course-session.md)
   - Configuration requise {#lic-system-requirements}
-    - [Configuration requise pour le cours en direct pour l’instructeur](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
+    - [Configuration requise pour les cours en direct](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
     - [Configuration requise supplémentaire par solution](/help/main-guide/live-instructor-course-readiness/system-requirements/additional-system-requirements-by-solution.md)
