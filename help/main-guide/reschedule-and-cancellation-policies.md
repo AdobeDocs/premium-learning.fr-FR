@@ -20,7 +20,7 @@ ht-degree: 0%
 
 Pour annuler votre inscription à une cohorte ou à un cours :
 
-1. Recherchez votre inscription sur la page [**[!UICONTROL Mon apprentissage ]**](https://experienceleague.adobe.com/en/premium/learnings).
+1. Recherchez votre inscription sur la page [**[!UICONTROL Mon apprentissage &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings).
 2. Cliquez sur **[!UICONTROL Désinscrire]**.
 
 Consultez les [conditions générales](/help/main-guide/terms-and-conditions.md) pour obtenir des informations complètes sur les politiques de replanification, d&#39;annulation et de non-présentation.
@@ -29,8 +29,8 @@ Consultez les [conditions générales](/help/main-guide/terms-and-conditions.md)
 
 Pour replanifier une date différente :
 
-1. Se désinscrire de votre cohorte ou cours. Vos inscriptions sont répertoriées sur la page [**[!UICONTROL Mon apprentissage ]**](https://experienceleague.adobe.com/en/premium/learnings).
-2. Revenez au [**[!UICONTROL catalogue Premium ]**](https://experienceleague.adobe.com/en/premium/premium-search) pour vous inscrire à une autre cohorte ou à une autre date de cours.
+1. Se désinscrire de votre cohorte ou cours. Vos inscriptions sont répertoriées sur la page [**[!UICONTROL Mon apprentissage &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings).
+2. Revenez au [**[!UICONTROL catalogue Premium &#x200B;]**](https://experienceleague.adobe.com/en/premium/premium-search) pour vous inscrire à une autre cohorte ou à une autre date de cours.
 
 Consultez les [conditions générales](/help/main-guide/terms-and-conditions.md) pour obtenir des informations complètes sur les politiques de replanification, d&#39;annulation et de non-présentation.
 
