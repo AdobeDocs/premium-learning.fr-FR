@@ -1,6 +1,7 @@
 ---
 title: Aperçu du rapport d'utilisation
 description: Découvrez les rapports d’utilisation des abonnements Premium Learning, y compris l’accès aux rapports, les données historiques disponibles et les modifications par rapport aux rapports précédents.
+hold: true
 autotag-review: '2026-10-19T15:42:56.241Z'
 TQID: 'https://experienceleague.adobe.com/DKaonydya8AzyNltcvU-gTpn8HmWIrt8mN0hDZTqZwM'
 product_v2:
@@ -9,9 +10,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '318'
+source-wordcount: '246'
 ht-degree: 0%
 ---
 
@@ -30,14 +31,12 @@ Le rapport d’utilisation est disponible sur demande auprès du point de contac
 
 ## Quelle quantité de données historiques est incluse dans chaque rapport mensuel ?
 
-Chaque rapport mensuel est cumulatif et inclut toutes les données disponibles à compter de juin 2026. Chaque futur rapport s’appuiera sur le précédent afin que vous puissiez afficher les activités d’apprentissage historiques et actuelles dans un seul rapport. Juin 2026 marque la transition vers la plateforme d’apprentissage actuelle. Les données de la plateforme précédente ne sont donc pas incluses dans ces rapports.
-
-## Pourquoi le rapport n’inclut-il pas les données antérieures à juin 2026 ?
-
-Le rapport mensuel d’utilisation comprend des données issues de la plateforme d’apprentissage actuelle, à compter de juin 2026. Les données historiques de la plateforme héritée sont disponibles dans un rapport distinct. Les points de contact d&#39;entreprise peuvent demander une copie en [nous contactant](https://adobe.service-now.com/adls?category=10).
+Chaque rapport mensuel est cumulatif. Chaque futur rapport s’appuiera sur le précédent afin que vous puissiez afficher les activités d’apprentissage historiques et actuelles dans un seul rapport.
 
 ## Pourquoi le nouveau rapport d’utilisation est-il différent des rapports précédents ?
 
 Le nouveau rapport d’utilisation est généré à partir de notre plateforme d’apprentissage actuelle, qui utilise un modèle de données différent de celui de la plateforme héritée. Par conséquent, certains champs et points de données ont été modifiés.
 
 Le rapport mis à jour inclut également des informations supplémentaires qui n’étaient pas disponibles auparavant, telles que des informations d’achèvement plus détaillées et une visibilité sur les messages d’échec des élèves, ce qui vous donne une vue plus complète des activités d’apprentissage de votre organisation.
+
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case).
