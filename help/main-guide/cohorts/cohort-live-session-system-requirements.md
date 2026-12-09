@@ -1,14 +1,13 @@
 ---
 title: Configuration requise pour les sessions en direct de cohorte
 description: Préparez les sessions en direct de la cohorte avec les conseils de configuration d’Adobe Connect, les exigences matérielles et logicielles et les ressources d’assistance technique.
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '369'
 ht-degree: 0%
@@ -21,7 +20,7 @@ ht-degree: 0%
 Les sessions en direct seront menées à l’aide d’Adobe Connect. Veillez à suivre ces points de contrôle pour éviter des problèmes techniques au cours de la session en direct :
 
 1. Exécutez ce [test de diagnostic](https://training.adobeconnect.com/common/help/en/support/meeting_test.htm) pour vous assurer qu’Adobe Connect fonctionne correctement sur votre système.
-1. Passez en revue les [spécifications techniques](https://helpx.adobe.com/fr/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) pour Adobe Connect.
+1. Passez en revue les [spécifications techniques](https://helpx.adobe.com/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) pour Adobe Connect.
 1. Vous pouvez rejoindre Adobe Connect par le biais d’un navigateur ou de l’application de bureau.
 a) Si l&#39;application de bureau est déjà installée et que vous rencontrez des problèmes, désinstallez l&#39;application Adobe Connect et réinstallez-la à l&#39;aide de la dernière version fournie [ici](https://helpx.adobe.com/in/adobe-connect/connect-downloads-updates.html).
 
@@ -53,4 +52,4 @@ Vous trouverez votre lien de salle de réunion virtuelle personnalisé dans votr
 >
 >Ne pas se connecter Vérifiez simplement que vous pouvez accéder au lien dans votre navigateur sans que le réseau de votre entreprise ne le bloque. Le message « Votre Adobe ID n’est pas lié à vos comptes de solution Adobe Experience Cloud » peut s’afficher, ce qui est normal. Le lien n’est pas destiné aux élèves qui souhaitent accéder à quoi que ce soit en avance sur la classe. Le premier jour du cours, votre instructeur vous fournira les informations d&#39;identification pour vous connecter.
 
-**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr).
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case).

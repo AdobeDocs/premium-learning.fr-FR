@@ -1,7 +1,6 @@
 ---
 title: Configuration requise supplémentaire par solution
 description: Examinez la configuration requise supplémentaire pour certaines solutions.
-hold: true
 autotag-review: '2026-10-12T16:22:41.915Z'
 TQID: 'https://experienceleague.adobe.com/EBrmc-CFkCnw6k2MS692tpo8c29vbhgKOWfe-sEfwHQ'
 product_v2:
@@ -12,7 +11,7 @@ topic_v2:
     internal-label: Accessibility
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '292'
 ht-degree: 2%
@@ -55,7 +54,7 @@ Si vous ne pouvez pas installer de logiciel, veillez à :
 
 Nous vous recommandons de télécharger et d’installer ces extensions Chrome :
 
-* [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/fr/docs/experience-platform/debugger/home)
+* [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/en/docs/experience-platform/debugger/home)
 * [Compositeur d’expérience visuelle Adobe Target](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca?pli=1)
 
-**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr).
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case).

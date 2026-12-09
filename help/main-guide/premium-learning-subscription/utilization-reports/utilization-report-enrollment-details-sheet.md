@@ -1,14 +1,13 @@
 ---
 title: Présentation de votre fiche d’informations d’inscription
 description: Découvrez comment interpréter les champs de la feuille Détails d’inscription de votre rapport d’utilisation de l’apprentissage.
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 0%
@@ -47,4 +46,4 @@ Référence rapide permettant de lire l’onglet « Détails de l’inscription 
 - Chaque ligne = une inscription au cours, pas un élève. Un élève avec 3 cours apparaît 3 fois.
 - Les lignes à rythme automatique afficheront toujours des vides pour le statut de diffusion de la classe, la présence, le début/la fin de la classe et le fuseau horaire. Ces colonnes s’appliquent uniquement aux sessions en direct.
 
-**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr).
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case).
