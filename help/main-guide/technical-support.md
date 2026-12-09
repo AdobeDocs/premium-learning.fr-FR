@@ -46,7 +46,7 @@ Vous avez besoin d&#39;aide pour lancer une salle de réunion ou un contenu ? Vo
 Rejoignez la salle de réunion en utilisant le lien personnalisé à l&#39;intérieur de vos invitations de calendrier.
 
 Si vous ne disposez pas d’une invitation au calendrier, ou si vous ne pouvez pas vous inscrire à partir du lien personnalisé, procédez comme suit pour lancer la salle de réunion :
-1. Accédez à [**[!UICONTROL Mon apprentissage ]**](https://experienceleague.adobe.com/en/premium/learnings).
+1. Accédez à [**[!UICONTROL Mon apprentissage &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Accédez à la section **[!UICONTROL Apprentissage en cours]**.
 1. Sous **[!UICONTROL Instructeur en direct]**, recherchez votre cours.
 1. Vous devriez voir une vue d’ensemble. Basculez vers l&#39;onglet **[!UICONTROL Détails de la session]** et recherchez le Jour auquel vous participez.
@@ -57,7 +57,7 @@ Si vous ne disposez pas d’une invitation au calendrier, ou si vous ne pouvez p
 Rejoignez la salle de réunion en utilisant le lien personnalisé à l&#39;intérieur de vos invitations de calendrier.
 
 Si vous ne disposez pas d’une invitation au calendrier, ou si vous ne pouvez pas vous inscrire à partir du lien personnalisé, procédez comme suit pour lancer la salle de réunion :
-1. Accédez à [**[!UICONTROL Mon apprentissage ]**](https://experienceleague.adobe.com/en/premium/learnings).
+1. Accédez à [**[!UICONTROL Mon apprentissage &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Accédez à la section **[!UICONTROL Apprentissage en cours]**.
 1. Recherchez la cohorte.
 1. Accédez à la semaine appropriée et développez la session.
