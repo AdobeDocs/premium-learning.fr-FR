@@ -29,7 +29,7 @@ Pour vous assurer que nos e-mails et invitations au calendrier sont envoyés à 
 
 S&#39;il vous manque un e-mail, veuillez vérifier votre dossier de courriers indésirables et tout onglet secondaire de la boîte de réception (tel que l&#39;onglet **[!UICONTROL Autre]** dans Outlook ou des vues filtrées similaires).
 
-**Environ une semaine avant le début de votre cohorte :** Recherchez un e-mail de bienvenue qui vous permet de commencer à accéder à vos activités de cohorte et aux exigences préalables au travail. En attendant, vous pouvez en savoir plus sur les objectifs et le programme de la cohorte dans [**[!UICONTROL Mon Hub ]**](https://experienceleague.adobe.com/en/premium/home).
+**Environ une semaine avant le début de votre cohorte :** Recherchez un e-mail de bienvenue qui vous permet de commencer à accéder à vos activités de cohorte et aux exigences préalables au travail. En attendant, vous pouvez en savoir plus sur les objectifs et le programme de la cohorte dans [**[!UICONTROL Mon Hub &#x200B;]**](https://experienceleague.adobe.com/en/premium/home).
 
 ## Comment puis-je accéder à un environnement à utiliser pendant la cohorte ?
 
