@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '433'
 ht-degree: 0%
 ---
 
@@ -17,22 +17,30 @@ ht-degree: 0%
 
 ## Comment le suivi de l’assiduité est-il effectué pour la cohorte ?
 
-L’assiduité est suivie uniquement en fonction de la participation aux sessions en direct. Si vous ne pouvez pas assister à une séance en temps réel, regarder l&#39;enregistrement après ne sera pas pris en compte dans votre dossier de présence.
+Avant janvier 2027, le suivi de l’assiduité était basé sur la participation à des sessions en direct et sur l’accomplissement d’au moins 75 % de chaque type d’activité au cours de chaque semaine. La participation en direct a été comptabilisée en fonction des exigences d’achèvement de la cohorte, mais pas en regardant les enregistrements des séances.
 
-## Pourquoi une participation en direct est-elle requise ?
+**À compter de janvier 2027, l’achèvement de la cohorte sera déterminé par la réussite du défi Capstone.** Bien que l’assiduité en direct ne soit plus prise en compte dans l’achèvement de la cohorte, les élèves doivent toujours participer à toutes les activités d’apprentissage hebdomadaires, y compris les sessions en direct.
 
-Les sessions en direct offrent des opportunités que les enregistrements ne peuvent pas entièrement répliquer. En participant en direct, vous pourrez poser des questions, participer à des discussions et vous entraîner avec vos pairs dans un environnement interactif. Nous encourageons tout le monde à participer en priorité à chaque séance dans la mesure du possible.
+## Pourquoi l’assistance en direct est-elle importante ?
+
+Les sessions en direct font partie intégrante de l’expérience d’apprentissage de la cohorte, et elles offrent l’occasion de discuter avec votre instructeur, de poser des questions, de participer à des discussions et de s’entraîner avec vos pairs, y compris de consacrer du temps à collaborer au Défi Capstone avec votre groupe.
+
+Bien que des enregistrements soient disponibles pour vous aider à rattraper les sessions manquées, nous vous encourageons à donner la priorité à la participation en direct pour rester engagé, tirer parti de votre apprentissage chaque semaine et vous préparer à réussir tout au long de la cohorte.
 
 ## Comment puis-je rester sur la bonne voie pendant la cohorte ?
 
-De courts quiz font partie des modules d&#39;auto-apprentissage de chaque semaine. Ils vous aident à vérifier votre compréhension des sujets et des concepts abordés.
+Pour rester sur la bonne voie, donnez la priorité à la participation à des sessions en direct, à l’accomplissement de modules et de quiz hebdomadaires à votre rythme et à votre contribution active au Défi Capstone de votre groupe tout au long de la cohorte.
 
-Vers la fin de la cohorte, vous allez terminer un dernier quiz d&#39;évaluation d&#39;environ 40 questions pour conclure votre apprentissage.
+De courts quiz sont inclus dans les modules d&#39;auto-apprentissage de chaque semaine pour vous aider à vérifier votre compréhension, à renforcer les concepts clés et à identifier les domaines dans lesquels vous pourriez avoir besoin d&#39;une pratique supplémentaire. Vers la fin de la cohorte, vous effectuerez une évaluation finale d&#39;environ 40 questions afin d&#39;évaluer votre compréhension globale.
 
-Vous pouvez également suivre vos progrès tout au long du projet du Défi Capstone. Cette activité de groupe vous donne la possibilité d’appliquer ce que vous avez appris à un scénario réel.
+Tout au long de la cohorte, vous travaillerez également avec votre groupe sur le Défi Capstone, en appliquant ce que vous avez appris à un scénario réel. En poursuivant vos activités d&#39;apprentissage hebdomadaires et en faisant des progrès constants avec votre groupe, vous serez prêt à relever avec succès le Défi Capstone et la cohorte.
+
+Nous vous encourageons également à utiliser le forum de discussion pour poser des questions, obtenir des conseils et rester en contact avec votre instructeur, votre animateur et vos collègues.
 
 ## Que se passe-t-il à la fin de la cohorte ?
 
-Les dernières semaines comprennent un Défi Capstone pour mettre en pratique votre apprentissage et du temps pour vous préparer à l’examen de certification Adobe.
+Au cours des dernières semaines de la cohorte, vous et votre groupe ferez une brève présentation de votre projet du Défi Capstone, présentant votre travail et recevant des commentaires des instructeurs et des collègues Adobe.
 
-Les badges d’achèvement de la cohorte seront disponibles dans [Mes réalisations](https://experienceleague.adobe.com/fr/premium/my-achievements).
+Pour les cohortes alignées avec une certification Adobe, des conseils et des astuces peuvent également vous aider à vous préparer à l’examen de certification approprié.
+
+Les badges d’achèvement de la cohorte seront disponibles dans [Mes réussites](https://experienceleague.adobe.com/en/premium/my-achievements).

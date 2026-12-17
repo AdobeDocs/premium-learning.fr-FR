@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '312'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ Rejoignez la salle de réunion en **utilisant le lien personnalisé à l&#39;int
 
 Si vous ne disposez pas d’une invitation de calendrier, procédez comme suit pour lancer la salle de réunion :
 
-1. Accédez à [**[!UICONTROL Mon apprentissage &#x200B;]**](https://experienceleague.adobe.com/fr/premium/learnings).
+1. Accédez à [**[!UICONTROL Mon apprentissage ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Accédez à la section **[!UICONTROL Apprentissage en cours]** .
 1. Recherchez la cohorte.
 1. Accédez à la semaine appropriée et développez la session.
@@ -33,7 +33,7 @@ Si vous ne disposez pas d’une invitation de calendrier, procédez comme suit p
 
 Si vous ne pouvez pas participer à partir du lien personnalisé inclus dans votre invitation de calendrier, procédez comme suit pour lancer la salle de réunion :
 
-1. Accédez à [**[!UICONTROL Mon apprentissage &#x200B;]**](https://experienceleague.adobe.com/fr/premium/learnings).
+1. Accédez à [**[!UICONTROL Mon apprentissage ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Accédez à la section **[!UICONTROL Apprentissage en cours]**.
 1. Recherchez la cohorte.
 1. Accédez à la semaine appropriée et développez la session.
@@ -41,9 +41,9 @@ Si vous ne pouvez pas participer à partir du lien personnalisé inclus dans vot
 
 ## J&#39;ai des problèmes avec mon environnement.
 
-Vous aurez accès à votre environnement sandbox le premier jour de votre cohorte.
+Vous aurez accès à votre environnement sandbox 24 heures avant le début de votre cohorte.
 
-Si vous rencontrez des problèmes avec votre environnement lors de vos activités de cohorte, [contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr) et fournissez une description détaillée de ce que vous rencontrez.
+Si vous rencontrez des problèmes avec votre environnement lors de vos activités de cohorte, [contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case) et fournissez une description détaillée de ce que vous rencontrez.
 
 ## J’ai des problèmes avec Adobe Connect.
 
