@@ -43,4 +43,4 @@ Au cours des dernières semaines de la cohorte, vous et votre groupe ferez une b
 
 Pour les cohortes alignées avec une certification Adobe, des conseils et des astuces peuvent également vous aider à vous préparer à l’examen de certification approprié.
 
-Les badges d’achèvement de la cohorte seront disponibles dans [Mes réussites](https://experienceleague.adobe.com/en/premium/my-achievements).
+Les badges d’achèvement de la cohorte seront disponibles dans [Mes réussites](https://experienceleague.adobe.com/fr/premium/my-achievements).
