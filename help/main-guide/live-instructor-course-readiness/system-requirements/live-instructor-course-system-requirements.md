@@ -48,4 +48,4 @@ Ressources supplémentaires :
 >
 >Ne pas se connecter Vérifiez simplement que vous pouvez accéder au lien dans votre navigateur sans que le réseau de votre entreprise ne le bloque. Il se peut que le message « Votre Adobe ID n’est pas lié à vos comptes de solution Adobe Experience Cloud » s’affiche, ce qui est normal. Les liens ne sont pas destinés aux élèves pour accéder à quoi que ce soit à l’avance jusqu’à votre arrivée en classe. Le premier jour du cours, votre instructeur vous fournira les informations d&#39;identification pour vous connecter.
 
-**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr).
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/fr/open-case).

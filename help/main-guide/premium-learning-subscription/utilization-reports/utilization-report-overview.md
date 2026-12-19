@@ -38,4 +38,4 @@ Le nouveau rapport d’utilisation est généré à partir de notre plateforme d
 
 Le rapport mis à jour inclut également des informations supplémentaires qui n’étaient pas disponibles auparavant, telles que des informations d’achèvement plus détaillées et une visibilité sur les messages d’échec des élèves, ce qui vous donne une vue plus complète des activités d’apprentissage de votre organisation.
 
-**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr).
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/fr/open-case).
