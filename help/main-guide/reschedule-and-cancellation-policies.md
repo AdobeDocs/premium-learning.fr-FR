@@ -33,4 +33,4 @@ Pour replanifier une date différente :
 
 Consultez les [conditions générales](/help/main-guide/terms-and-conditions.md) pour obtenir des informations complètes sur les politiques de replanification, d&#39;annulation et de non-présentation.
 
-**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr).
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/fr/open-case).

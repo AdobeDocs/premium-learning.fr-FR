@@ -33,4 +33,4 @@ Si vous ne disposez pas d’une invitation au calendrier, ou si vous ne pouvez p
    >
    >La salle de réunion est disponible 15 minutes avant l&#39;heure de départ.
 
-**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr).
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/fr/open-case).

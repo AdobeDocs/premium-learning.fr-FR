@@ -52,4 +52,4 @@ Vous trouverez votre lien de salle de réunion virtuelle personnalisé dans votr
 >
 >Ne pas se connecter Vérifiez simplement que vous pouvez accéder au lien dans votre navigateur sans que le réseau de votre entreprise ne le bloque. Le message « Votre Adobe ID n’est pas lié à vos comptes de solution Adobe Experience Cloud » peut s’afficher, ce qui est normal. Le lien n’est pas destiné aux élèves qui souhaitent accéder à quoi que ce soit en avance sur la classe. Le premier jour du cours, votre instructeur vous fournira les informations d&#39;identification pour vous connecter.
 
-**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/en/open-case?lang=fr).
+**Question non répertoriée ici ?** [Contactez-nous](https://experienceleague.adobe.com/support/v2/fr/open-case).
